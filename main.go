@@ -117,7 +117,7 @@ func main() {
 	}
 	defer db.Close()
 
-	// Создаём таблицу, если её нет??
+	// Создаём таблицу, если её нет
 	err = createTable(db)
 	if err != nil {
 		fmt.Println("Ошибка создания таблицы:", err)
